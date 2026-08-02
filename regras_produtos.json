@@ -1,4 +1,4 @@
-﻿{
+{
  "unidades_medida": ["UN", "KG", "CX"],
  "alerta_estoque_baixo": 10
 }
